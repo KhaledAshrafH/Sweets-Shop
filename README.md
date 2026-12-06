@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/cover.png" alt="Sweets Shop cover" width="100%" />
+<img src="assets/Sweets-Shop-cover-rounded.png" alt="Sweets Shop cover" width="100%" />
 
 # Sweets Shop
 
